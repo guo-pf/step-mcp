@@ -1,0 +1,19 @@
+{
+  "name": "revloop-dev",
+  "plugins": [
+    {
+      "name": "revloop",
+      "source": "./revloop",
+      "version": "0.3.9",
+      "description": "Two-model implementation, review, adjudication, and test-gated iteration for ZCode.",
+      "displayName": "RevLoop",
+      "displayName_i18n": {
+        "zh-CN": "RevLoop 双模型循环评审"
+      },
+      "description_i18n": {
+        "zh-CN": "双模型实现、独立结构化评审、裁决与测试门禁的有限循环工作流。"
+      },
+      "category": "developer-tools"
+    }
+  ]
+}
